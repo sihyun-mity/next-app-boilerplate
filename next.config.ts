@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   experimental: {
     scrollRestoration: true,
     agentFeedback: false,
+    agentUpgrade: 'latest',
   },
   reactCompiler: true,
   cacheComponents: true,
